@@ -18,7 +18,7 @@ Welcome to my GitHub profile! I am a technology researcher who transforms comple
 * **Design & Modeling:** AutoCAD, Blender, GIMP.
 
 ### 📫 Let's Connect!
-* **LinkedIn:** **Altay Çavuş* **(https://www.linkedin.com/in/altay-çavuş-260857399)**
+* **LinkedIn:** **Altay Çavuş* **(www.linkedin.com/in/altaycavus)**
 * **Email:** **(altaycavuss@gmail.com)**
 
 ---
@@ -44,6 +44,6 @@ GitHub profilime hoş geldin! Karmaşık yörünge mekaniği ve mekansal veri di
 * **Tasarım ve Modelleme:** AutoCAD, Blender, GIMP.
 
 ### 📫 Bana Ulaşın!
-* **LinkedIn:** **Altay Çavuş* **(https://www.linkedin.com/in/altay-çavuş-260857399)**
+* **LinkedIn:** **Altay Çavuş* **(www.linkedin.com/in/altaycavus)**
 * **Email:** **(altaycavuss@gmail.com)**
 
