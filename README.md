@@ -10,7 +10,7 @@ My interests lie at the intersection of **Space Engineering, Scientific Computin
 
 ### 🛰️ Featured Projects
 
-- **[StarWeb-CARA](https://github.com/altonythecoder):** A 3D Conjunction Assessment and Collision Risk Analysis (CARA) application for Low Earth Orbit (LEO) satellites, featuring apsis pre-filtering, collision probability (\(P_c\)) calculations, fragmentation risk modeling, and interactive 3D encounter visualization.
+- **[StarWeb-CARA](https://github.com/altonythecoder](https://github.com/altonythecoder/StarWeb-CARA):** A 3D Conjunction Assessment and Collision Risk Analysis (CARA) application for Low Earth Orbit (LEO) satellites, featuring apsis pre-filtering, collision probability (\(P_c\)) calculations, fragmentation risk modeling, and interactive 3D encounter visualization.
 
 - **[locaSAT](https://github.com/altonythecoder/locasat-location.leosat):** A real-time 3D satellite tracking and Ground Control Station (GCS) platform featuring SGP4 orbital propagation, asynchronous WebSocket telemetry streaming, constellation visualization, and Docker-based deployment.
 
