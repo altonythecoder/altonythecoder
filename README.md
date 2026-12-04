@@ -36,7 +36,7 @@ My interests lie at the intersection of **Space Engineering, Scientific Computin
 
 - **LinkedIn:** [linkedin.com/in/altaycavus](https://www.linkedin.com/in/altaycavus)
 - **Email:** [altaycavuss@gmail.com](mailto:altaycavuss@gmail.com)
-
+- **YouTube:** [@altonythecoder](https://www.youtube.com/@altonythecoder) 
 ---
 
 # Merhaba, Ben Altay! 👋 🚀
@@ -77,3 +77,4 @@ My interests lie at the intersection of **Space Engineering, Scientific Computin
 
 - **LinkedIn:** [linkedin.com/in/altaycavus](https://www.linkedin.com/in/altaycavus)
 - **E-posta:** [altaycavuss@gmail.com](mailto:altaycavuss@gmail.com)
+- **YouTube:** [@altonythecoder](https://www.youtube.com/@altonythecoder) 
